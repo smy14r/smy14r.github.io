@@ -1026,6 +1026,7 @@ strong { color: var(--text); font-weight: 600; }
   margin: 0 auto;
   transition: border-color 0.3s, box-shadow 0.3s;
 }
+.pub-card + .pub-card { margin-top: 24px; }
 .pub-card:hover {
   border-color: var(--border-s);
   box-shadow: 0 20px 60px rgba(0,0,0,0.5);

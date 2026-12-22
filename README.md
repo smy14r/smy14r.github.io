@@ -6,7 +6,7 @@ Personal portfolio website showcasing my work as a Software Development Engineer
 
 ## About Me
 
-I'm a Software Development Engineer at Adobe Systems, Noida, specializing in full-stack development and microservices architecture. I work on Adobe Creative Cloud products serving millions of users worldwide. I'm also a published researcher with work in the International Journal of Information Technology.
+I'm a Software Development Engineer at Adobe Systems, Noida, specializing in full-stack development and microservices architecture. I work on Adobe Creative Cloud products serving millions of users worldwide. I'm also a published researcher with work in the International Journal of Information Technology and the International Research Journal of Engineering and Technology.
 
 ## Features
 
@@ -75,8 +75,9 @@ I'm a Software Development Engineer at Adobe Systems, Noida, specializing in ful
 
 ## Professional Highlights
 
-- **3+ years** at Adobe Systems working on Creative Cloud products
+- **4.5+ years** at Adobe Systems working on Creative Cloud products
 - **Published Researcher** - International Journal of Information Technology (IJIT), 2025
+- **IRJET Publication** - [Capability Is Not Consistency: A Five-Repeat, Execution-Gated Study of Tool-Using Agents in Sessionless MCP Workflows](https://www.irjet.net/archives/V13/i12/IRJET-V13I1228.pdf) — Saumya Shrivastava; Volume 13, Issue 12, Dec 2026, S.No. 28 ([journal issue](https://www.irjet.net/volume13-issue12))
 - **CGPA:** 9.83/10 from Chitkara University
 - **International Experience:** ERASMUS+ exchange in Croatia, Research intern in Taiwan
 - **International Chess Player:** FIDE-rated
