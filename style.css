@@ -1106,10 +1106,10 @@ strong { color: var(--text); font-weight: 600; }
 /* ══ CONTACT ══════════════════════════════════ */
 .contact-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 48px;
   align-items: center;
-  max-width: 860px;
+  max-width: 540px;
   margin: 0 auto;
 }
 .contact-lead {
@@ -1137,6 +1137,7 @@ strong { color: var(--text); font-weight: 600; }
 .contact-row span   { font-size: 15px; color: var(--text-2); }
 .contact-link { font-size: 15px; color: var(--text-2); text-decoration: none; transition: color 0.2s; }
 .contact-link:hover { color: var(--blue); }
+.contact-info > .cta-block { margin-top: 24px; }
 .contact-social-row { display: flex; flex-wrap: wrap; gap: 10px; }
 .contact-social-row a {
   display: inline-flex;
