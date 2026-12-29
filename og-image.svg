@@ -29,7 +29,7 @@
   <text x="80" y="320" font-family="system-ui,-apple-system,sans-serif" font-weight="400" font-size="36" fill="#0071e3">Software Development Engineer 2</text>
 
   <!-- Company -->
-  <text x="80" y="375" font-family="system-ui,-apple-system,sans-serif" font-weight="300" font-size="30" fill="#a1a1a6">Adobe · Applied AI · Trustworthy AI Research</text>
+  <text x="80" y="375" font-family="system-ui,-apple-system,sans-serif" font-weight="300" font-size="30" fill="#a1a1a6">Adobe · Software Engineering · ML &amp; Applied AI</text>
 
   <!-- Stats row -->
   <text x="80"  y="490" font-family="system-ui,-apple-system,sans-serif" font-weight="700" font-size="28" fill="#f5f5f7">4.5+</text>

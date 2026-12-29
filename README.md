@@ -1,18 +1,19 @@
 # Saumya Shrivastava - Portfolio Website
 
-Personal portfolio website showcasing my work as a Software Development Engineer 2 at Adobe and my research on trustworthy AI.
+Personal portfolio website showcasing both my software-engineering experience and my ML / applied AI projects and research, supporting MS applications in Software Engineering with AI/ML specialization and in AI/ML.
 
 🔗 **Live Site:** [https://smy14r.github.io/](https://smy14r.github.io/)
 
 ## About Me
 
-Software Development Engineer 2 at Adobe with 4.5+ years of experience. My work spans applied AI, retrieval, LLM evaluation and multi-agent tooling, with research focused on reliability, robustness and calibration.
+Software Development Engineer 2 at Adobe with 4.5+ years of experience. My work spans production services, backend APIs and release engineering, alongside ML experiments, retrieval, LLM evaluation and multi-agent tooling. My research interests include trustworthy AI, robustness, calibration and optimization.
 
 ## Features
 
 - **Responsive Design:** Mobile-friendly layout that works on all devices
 - **Interactive Navigation:** Smooth scrolling sidebar and mobile navigation
-- **Project Showcase:** Featured projects with live demos and GitHub links
+- **Two Visible Tracks:** Software Engineering and ML & Applied AI, with direct navigation and hero links; neither track is hidden behind a toggle
+- **Work Showcase:** Production-engineering highlights, a release-engineering research system, and four ML / applied AI projects with evidence links
 - **Publications Section:** Academic research and publications
 - **Skills Overview:** Visual representation of technical skills and expertise
 - **Contact Information:** Easy ways to get in touch
@@ -27,7 +28,11 @@ Software Development Engineer 2 at Adobe with 4.5+ years of experience. My work 
 
 ## Projects Featured
 
-### AI / ML
+### Software Engineering
+- **Adobe — Installer Signing & Notarization** — Asynchronous signing with scalable API/worker tiers, durable state, resumable workflows and content-based deduplication. Stack: Java, Spring Boot, RabbitMQ, PostgreSQL, Amazon S3. *Adobe Internal Code*
+- **Adobe — Build & Installer Delivery** — Contributions to modular Python build and installer pipelines for Windows/macOS, with REST/Kafka lifecycle tracking and notifications. Stack: Python, Jenkins, Docker, Git, Artifactory, REST APIs, Kafka, Pytest. *Adobe Internal Code*
+
+### ML & Applied AI
 - [cifar10-robustness-and-calibration](https://github.com/smy14r/cifar10-robustness-and-calibration) — Corruption robustness, adversarial attacks and calibration
 - [lora-tool-calling-lab](https://github.com/smy14r/lora-tool-calling-lab) — Tool execution and no-call behavior; documented negative result
 - [rag-hallucination-bench](https://github.com/smy14r/rag-hallucination-bench) — Exploratory evidence-aware detection
@@ -52,11 +57,22 @@ Trustworthy AI · LLM evaluation · Tool-using agents · Information retrieval �
 
 ## Key Sections
 
-1. **Home:** Introduction and professional title
-2. **About:** Professional summary, skills, experience timeline
-3. **Projects:** Four AI/ML projects in the original card layout, with concise summaries and technology tags; publication artifacts appear only under Publications
-4. **Publications:** Research papers and academic work
-5. **Contact:** Contact information and social links
+1. **Home:** Actual professional title and a balanced Software Engineering + ML / Applied AI introduction, with direct links to both tracks
+2. **Education:** Computer science degree, exchange semester and winter school
+3. **About:** Software foundations and ML / applied AI research interests
+4. **Experience:** Two concise Software and two Applied AI summaries with similar visual weight; supporting architecture and delivery highlights appear in Software Engineering
+5. **Software Engineering:** Two concise Adobe work highlights, marked *Adobe Internal Code*; RelengDesk appears only under Research & Publications
+6. **ML & Applied AI:** Four projects with unchanged results, limitations and evidence links; the existing `#projects` anchor remains valid
+7. **Research & Publications:** Academic work in agents, optimization and release engineering; paper artifacts remain here
+8. **Contact:** Contact information and social links
+
+## MS Application Positioning
+
+Maintain one balanced portfolio rather than separate copies. Tailor the emphasis in application materials: software-first for Software Engineering with AI/ML specialization, and research/ML-first for AI/ML programs. The website preserves the same roles, dates and evidence for both audiences; software tenure is not presented as ML tenure.
+
+For Software Engineering programs with an AI focus, the Adobe signing and notarization service demonstrates asynchronous architecture, concurrency and reliability in distributed systems. These are foundations relevant to production AI systems, but the service is presented as software engineering work, not an AI project.
+
+The Adobe build and installer-delivery framework adds evidence of modular software architecture, event-driven systems and developer tooling, with contribution wording preserved rather than implying sole ownership.
 
 ## Connect With Me
 
@@ -70,7 +86,7 @@ Trustworthy AI · LLM evaluation · Tool-using agents · Information retrieval �
 ## Professional Highlights
 
 - **Software Development Engineer 2 · 4.5+ years** at Adobe, working on applied AI
-- **Adobe Experience:** Multi-agent citation evaluation, knowledge-graph/RAG systems, approval-gated MCP operations and production-platform engineering, summarized within the existing experience card
+- **Adobe Experience:** Distributed installer signing and notarization, modular Python build pipelines and installer creation, AEM metadata APIs, multi-agent citation evaluation, knowledge-graph/RAG systems and approval-gated MCP operations, summarized within the existing experience card
 - **Research Internship:** Seven weeks at National Chung Cheng University in trustworthy data governance, applying explainability and fairness toolkits and exploring adversarial robustness
 - **Product Internship:** Spring Boot/Kibana offer-consumption analytics and centralized ELK logging at Adobe; led to a full-time offer
 - **Published Researcher** - International Journal of Information Technology (IJIT), 2025

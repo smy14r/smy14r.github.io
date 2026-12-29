@@ -322,24 +322,15 @@ strong { color: var(--text); font-weight: 600; }
   opacity: 0;
   animation: fadeIn 1s 1.8s forwards;
 }
-.scroll-mouse {
-  width: 22px; height: 36px;
-  border: 1.5px solid var(--text-3);
-  border-radius: 11px;
-  display: flex;
-  justify-content: center;
-  padding-top: 6px;
+.scroll-chevron {
+  display: block;
+  font-size: 20px;
+  color: var(--text-2);
+  animation: scrollCue 1.8s ease-in-out infinite;
 }
-.scroll-wheel {
-  width: 3px; height: 6px;
-  background: var(--text-3);
-  border-radius: 2px;
-  animation: scrollWheel 1.8s ease-in-out infinite;
-}
-@keyframes scrollWheel {
-  0%  { transform: translateY(0); opacity: 1; }
-  80% { transform: translateY(10px); opacity: 0; }
-  100%{ transform: translateY(0); opacity: 0; }
+@keyframes scrollCue {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
 }
 
 /* Hero entrance animations */
@@ -424,6 +415,13 @@ strong { color: var(--text); font-weight: 600; }
   line-height: 1.08;
   color: var(--text);
   margin-top: 10px;
+}
+.section-intro {
+  max-width: 680px;
+  margin: 20px auto 0;
+  font-size: 16px;
+  color: var(--text-2);
+  line-height: 1.72;
 }
 
 /* ══ ABOUT ═══════════════════════════════════ */
@@ -1012,6 +1010,7 @@ strong { color: var(--text); font-weight: 600; }
 .proj-gh:hover { color: var(--text); border-color: var(--border-s); }
 .proj-card h3 { font-size: 20px; font-weight: 600; letter-spacing: -0.015em; }
 .proj-card > p { font-size: 15px; color: var(--text-2); line-height: 1.72; flex: 1; }
+.proj-note { font-size: 14px; color: var(--text-2); }
 .proj-tech { display: flex; flex-wrap: wrap; gap: 7px; }
 .proj-tech span {
   font-size: 12px;
@@ -1568,6 +1567,7 @@ body.cursor-click .cursor-ring { width: 24px; height: 24px; border-color: var(--
 
 /* ── Character-by-character title reveal ── */
 .char-line { display: block; }
+.tword { display: inline-block; }
 .char-sp   { display: inline; white-space: pre; }
 .tchar {
   display: inline-block;
@@ -1620,7 +1620,7 @@ body.cursor-click .cursor-ring { width: 24px; height: 24px; border-color: var(--
 /* ── Prefers reduced motion ── */
 @media (prefers-reduced-motion: reduce) {
   .page-loader, .split-line-inner, .ripple-wave,
-  .cursor-dot, .cursor-ring { animation: none !important; transition: none !important; }
+  .cursor-dot, .cursor-ring, .scroll-chevron { animation: none !important; transition: none !important; }
 }
 
 /* ══ EXPERIENCE GRID ═══════════════════════════════════ */
