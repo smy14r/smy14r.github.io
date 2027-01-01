@@ -11,10 +11,11 @@ Software Development Engineer 2 at Adobe with 4.5+ years of experience. My work 
 ## Features
 
 - **Responsive Design:** Mobile-friendly layout that works on all devices
+- **Consistent Cards:** Shared padding, corners, heading typography and icon sizes; equal-height project and personal cards in multi-column grids, with content-sized featured cards and mobile stacks
 - **Interactive Navigation:** Smooth scrolling sidebar and mobile navigation
 - **Two Visible Tracks:** Software Engineering and ML & Applied AI, with direct navigation and hero links; neither track is hidden behind a toggle
-- **Work Showcase:** Production-engineering highlights, two independent software projects, and four ML / applied AI projects with evidence links
-- **Publications Section:** Academic research and publications
+- **Work Showcase:** Production-engineering highlights, two independent software projects, and four ML / applied AI projects; descriptions and evidence stay together, with compact links and bottom-aligned technology tags
+- **Publications Section:** Compact, equal-height desktop cards with smaller metadata and aligned paper/code links; every card retains its description, with content-sized mobile stacks
 - **Skills Overview:** Visual representation of technical skills and expertise
 - **Contact Information:** Easy ways to get in touch
 
