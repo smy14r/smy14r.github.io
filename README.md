@@ -13,7 +13,7 @@ Software Development Engineer 2 at Adobe with 4.5+ years of experience. My work 
 - **Responsive Design:** Mobile-friendly layout that works on all devices
 - **Interactive Navigation:** Smooth scrolling sidebar and mobile navigation
 - **Two Visible Tracks:** Software Engineering and ML & Applied AI, with direct navigation and hero links; neither track is hidden behind a toggle
-- **Work Showcase:** Production-engineering highlights, a release-engineering research system, and four ML / applied AI projects with evidence links
+- **Work Showcase:** Production-engineering highlights, two independent software projects, and four ML / applied AI projects with evidence links
 - **Publications Section:** Academic research and publications
 - **Skills Overview:** Visual representation of technical skills and expertise
 - **Contact Information:** Easy ways to get in touch
@@ -31,6 +31,8 @@ Software Development Engineer 2 at Adobe with 4.5+ years of experience. My work 
 ### Software Engineering
 - **Adobe — Installer Signing & Notarization** — Asynchronous signing with scalable API/worker tiers, durable state, resumable workflows and content-based deduplication. Stack: Java, Spring Boot, RabbitMQ, PostgreSQL, Amazon S3. *Adobe Internal Code*
 - **Adobe — Build & Installer Delivery** — Contributions to modular Python build and installer pipelines for Windows/macOS, with REST/Kafka lifecycle tracking and notifications. Stack: Python, Jenkins, Docker, Git, Artifactory, REST APIs, Kafka, Pytest. *Adobe Internal Code*
+- [Java Impact Analyzer](https://github.com/smy14r/java-impact-analyzer) — Java change-impact CLI with explainable dependency paths, committed-revision comparisons, mapped test recommendations and cached AST reuse with full/incremental equivalence checks. Validated on Apache Commons CLI: 23 Java files and 884 reference edges. [Validation](https://github.com/smy14r/java-impact-analyzer#validation-and-results). Stack: Java, JavaParser, Maven, Git.
+- [Reliable Workflow Execution Engine](https://github.com/smy14r/reliable-workflow-execution-engine) — Durable PostgreSQL-backed DAG scheduling with concurrent workers, isolated child-JVM execution, leases, bounded retries, crash recovery and hard timeouts validated through failure-injection tests. Local synthetic benchmarks measured 2.52x throughput from 1 to 4 workers and crash recovery in 9.046 s. [Results](https://github.com/smy14r/reliable-workflow-execution-engine#measured-local-results). Stack: Java, Spring Boot, PostgreSQL, Docker, Testcontainers.
 
 ### ML & Applied AI
 - [cifar10-robustness-and-calibration](https://github.com/smy14r/cifar10-robustness-and-calibration) — Corruption robustness, adversarial attacks and calibration
@@ -61,7 +63,7 @@ Trustworthy AI · LLM evaluation · Tool-using agents · Information retrieval �
 2. **Education:** Computer science degree, exchange semester and winter school
 3. **About:** Software foundations and ML / applied AI research interests
 4. **Experience:** Two concise Software and two Applied AI summaries with similar visual weight; supporting architecture and delivery highlights appear in Software Engineering
-5. **Software Engineering:** Two concise Adobe work highlights, marked *Adobe Internal Code*; RelengDesk appears only under Research & Publications
+5. **Software Engineering:** Two concise Adobe work highlights, marked *Adobe Internal Code*, plus Java Impact Analyzer and Reliable Workflow Execution Engine with GitHub links; RelengDesk appears only under Research & Publications
 6. **ML & Applied AI:** Four projects with unchanged results, limitations and evidence links; the existing `#projects` anchor remains valid
 7. **Research & Publications:** Academic work in agents, optimization and release engineering; paper artifacts remain here
 8. **Contact:** Contact information and social links
@@ -91,7 +93,7 @@ The Adobe build and installer-delivery framework adds evidence of modular softwa
 - **Product Internship:** Spring Boot/Kibana offer-consumption analytics and centralized ELK logging at Adobe; led to a full-time offer
 - **Published Researcher** - International Journal of Information Technology (IJIT), 2025
 - **IRJET Publication** - [Capability Is Not Consistency: A Five-Repeat, Execution-Gated Study of Tool-Using Agents in Sessionless MCP Workflows](https://www.irjet.net/archives/V13/i12/IRJET-V13I1228.pdf) — Saumya Shrivastava; Volume 13, Issue 12, Dec 2026, S.No. 28 ([journal issue](https://www.irjet.net/volume13-issue12))
-- **IJSRD Publication** - Sharp Predecessor Bounds and Attainment Thresholds for Rounded Quadratic Gradient Descent · [Code](https://github.com/smy14r/rounded-gradient-descent-research). Volume, issue, year and paper link are omitted until supplied.
+- **IJSRD Publication** - [Sharp Predecessor Bounds and Attainment Thresholds for Rounded Quadratic Gradient Descent](https://www.ijsrd.com/articles/IJSRDV14I100066.pdf) — Saumya Shrivastava; Volume 14, Issue 10, 2026, pp. 182–186 · [Code](https://github.com/smy14r/rounded-gradient-descent-research).
 - **IJIT Co-author:** RelengDesk — with Satyendra Tiwari
 - **CGPA:** 9.83/10 from Chitkara University
 - **International Experience:** ERASMUS+ exchange in Croatia, Research intern in Taiwan
