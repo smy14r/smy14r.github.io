@@ -17,6 +17,7 @@ Software Development Engineer 2 at Adobe with 4.5+ years of experience. My work 
 - **Work Showcase:** Production-engineering highlights, two independent software projects, and four ML / applied AI projects; descriptions and evidence stay together, with compact links and bottom-aligned technology tags
 - **Publications Section:** Compact, equal-height desktop cards with smaller metadata and aligned paper/code links; every card retains its description, with content-sized mobile stacks
 - **Skills Overview:** Visual representation of technical skills and expertise
+- **Beyond Engineering:** Languages and International Experience cards above a full-width Chess Achievements panel with a chess piece, tournament participation, national rank and championship achievements; centered layout capped at 900px with responsive stacking, scroll reveal and reduced-motion support
 - **Contact Information:** Easy ways to get in touch
 
 ## Technical Stack
